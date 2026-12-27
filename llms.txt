@@ -1,0 +1,15 @@
+# Lindblad probe complexity
+
+How many distinct joint inputs identify every time-independent generator with a prescribed jump-rank bound?
+
+- Quick result and examples — README.md
+- Model, access, rank definitions and uniform quantifiers — science/README.md
+- Two generators with identical uncontrolled trajectories — science/hidden.md
+- Gaussian frames, unequal spectra, one-sided rank and the trace norm estimate — science/frames.md
+- Adjoint tests, mixed state preparation, virtual width, normalization and recovery — science/experiment.md
+- One bounded delay, tolerances and a sufficient repetition count — science/delay.md
+- Nearby work and resource comparisons — references/RELATED_WORK.md and references/references.bib
+- Study route — learning/LIDAR_BRIDGE.md followed by learning/MILESTONES.md
+- Reproduction — verification/README.md and verification/check.py
+
+Read the model before quoting a rate. Rank of an input, rank of the dissipator and dimension of a retained reference have different roles. The preparation count concerns a fixed universal list with full output access. Count every retained record. The guarantee for a common positive delay requires a norm cap. The finite tests do not certify the random design probability or an optimal number of repetitions.
